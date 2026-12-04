@@ -18,7 +18,7 @@ Each condition is run with 1%, 10% and 100% of the training data and three seeds
 ```
 .
 ├── README.md
-├── <notebook name>.ipynb     Full pipeline with saved outputs
+├── CIS6060_BIOINFORMATICS_PROJECT.ipynb     Full pipeline with saved outputs
 ├── requirements.txt          Package versions
 ├── results/                  Metrics of all 36 runs and summary tables
 └── figures/
