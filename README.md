@@ -44,7 +44,7 @@ The dataset is not included. Download it from Zenodo (record 5502060, DOI 10.528
 2. Set the data folder path in the settings cell.
 3. Run all cells in order.
 
-Approximate run time: [add your total run time]. One epoch on the full training set takes about 31 to 32 seconds on a T4 GPU.
+Approximate run time: about 4 hours in total on a Colab T4 GPU (about 3.6 hours of model training across the 36 runs, plus data preparation and attribution scoring). Training time per run depends on early stopping: under 1 minute at 1% of the data, 1 to 2 minutes at 10%, and 9 to 26 minutes at 100%.
 
 ## Main result
 
