@@ -28,7 +28,7 @@ Training set size had the largest effect on performance. Attribution-masked augm
 ├── requirements.txt                       # Package versions
 ├── results/                               # Metrics of all 36 runs and summary tables
 └── figures/
-    ├── make_figures.py                    # Draws the result figures used in the report
+    ├── make_figures.py                     # Generates the result figures from final metrics
     ├── pearson_paper.png
     └── gain_over_c0_paper.png
 ```
